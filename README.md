@@ -34,7 +34,7 @@ A coursework workflow developed and validated on the Loki Linux computing cluste
 
 **Technologies:** Bash, Python, Linux, Conda, FastQC, Trimmomatic, MultiQC, Git, and GitHub.
 
-The final source code is maintained in a private coursework repository pending assessment.
+**Source code and documentation:** [IBBC – Scripting Evaluation](https://github.com/drluongtuandung/IBBC_Scripting_Evaluation).
 
 ### [IBBC – Bash Scripting and Git Exercises](https://github.com/drluongtuandung/IBBC_scripts_2026)
 
