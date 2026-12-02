@@ -14,19 +14,33 @@ My long-term goal is to bridge clinical medicine and computational biology, with
 
 ## Current Learning Focus
 
-- **Programming:** R, Python, and Bash
-- **Computational tools:** Git, GitHub, and Linux
+- **Programming and automation:** R, Python, Bash, and manifest-driven workflows
+- **Computational tools:** Linux, Conda, Git, and GitHub
 - **Data analysis:** Biostatistics, multivariate analysis, and machine learning
-- **Bioinformatics:** Genomic data processing, RNA-seq analysis, and reproducible workflows
+- **Bioinformatics:** Genomic data processing, sequencing quality control, RNA-seq analysis, and reproducible workflows
 - **Research interests:** Cancer metabolism, transcriptomics, and molecular mechanisms of pancreatic cancer
 
 ## Featured Projects
 
+### Automated Paired-End FASTQ Quality Control and Preprocessing
+
+A coursework workflow developed and validated on the Loki Linux computing cluster as part of the MSc in Bioinformatics and Computational Biology at the University of Lisbon.
+
+- Raw and post-trimming quality assessment using FastQC, preprocessing using Trimmomatic, and aggregated reports using MultiQC.
+- Interactive default and custom parameters, non-interactive batch processing, and manifest-based sample management.
+- Independent run directories, parameter tracking, software version logging, and error handling.
+- Automated comparison of quality-control metrics and read-count consistency checks.
+- Functional testing on a small demonstration dataset and a scalability dry run with 101 sample IDs (not independent biological samples).
+
+**Technologies:** Bash, Python, Linux, Conda, FastQC, Trimmomatic, MultiQC, Git, and GitHub.
+
+The final source code is maintained in a private coursework repository pending assessment.
+
 ### [IBBC – Bash Scripting and Git Exercises](https://github.com/drluongtuandung/IBBC_scripts_2026)
 
-Coursework in Bash scripting, Linux, Git, and GitHub, including introductory bioinformatics workflows and FASTQ quality-control exercises.
+Practical coursework covering Linux command-line operations, Bash programming, file processing, workflow automation, and Git-based version control.
 
-Additional computational biology and cancer research projects will be documented here as they develop.
+Additional projects in genomic data analysis, machine learning, and computational oncology will be documented here as they develop.
 
 ## Research Direction
 
